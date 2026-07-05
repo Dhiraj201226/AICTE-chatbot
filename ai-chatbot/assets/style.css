@@ -1,0 +1,81 @@
+/* style.css - Clean professional styling */
+
+/* Main container */
+.stApp {
+    background-color: #f8f9fa;
+    color: #343a40;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #e9ecef;
+    border-right: 1px solid #dee2e6;
+}
+
+[data-testid="stSidebar"] h1 {
+    color: #212529;
+    font-weight: 700;
+}
+
+/* Chat Input Styling */
+.stChatInput {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Typography */
+.stMarkdown p {
+    font-size: 16px;
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+}
+
+/* Button styling */
+.stButton button {
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton button:hover {
+    background-color: #0056b3;
+    border-color: #004a99;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #adb5bd;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6c757d;
+}
+
+/* Chat message bubbles */
+[data-testid="stChatMessage"] {
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+[data-testid="stChatMessage"]:nth-child(even) {
+    background-color: #ffffff; /* Assistant messages */
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+[data-testid="stChatMessage"]:nth-child(odd) {
+    background-color: #f1f3f5; /* User messages */
+}
