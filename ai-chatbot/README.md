@@ -1,34 +1,70 @@
-# Campus Assistant Chatbot
+<div align="center">
+  <h1>🎓 Campus Assistant Chatbot</h1>
+  <p><i>An interactive, rule-based virtual guide for university students.</i></p>
 
-A rule-based AI chatbot web application built using Python and Streamlit. This project was developed as part of an assignment on Chatbot Development.
+  [![Python Version](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
+  [![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg)](https://streamlit.io/)
+  [![AICTE](https://img.shields.io/badge/Assignment-Completed-brightgreen.svg)]()
+</div>
 
-## Project Overview
+<hr/>
 
-This project provides a modern, responsive, and conversational interface acting as a **University Campus Assistant**. It is designed to handle structured conversation flows and provide logical responses to student queries regarding library hours, fee payments, and hostel accommodations.
+## 📖 Overview
 
-## Features
+The **Campus Assistant Chatbot** is a lightning-fast, highly accurate web application built to help university students navigate their daily queries. Instead of relying on generative AI, it utilizes a robust **rule-based Natural Language Processing (NLP)** engine via regular expressions. This ensures that answers regarding administrative tasks, deadlines, and facilities are **100% factually correct**.
 
-- **Rule-Based AI Logic**: Uses regex intent matching for precise, fast, and relevant responses.
-- **Fallback Mechanism**: Gracefully handles unknown queries with a helpful error response.
-- **Real-time Chat**: Interact with the bot in real-time.
-- **Persistent Chat History**: Conversation context is preserved during the session.
-- **Responsive UI**: Mobile-friendly and clean professional design.
+## ✨ Key Features
 
-## Installation
+- ⚡ **Instant Responses**: No heavy models to load; the bot answers immediately.
+- 🎯 **Rule-Based Accuracy**: Guaranteed factual responses for supported topics.
+- 💬 **Stateful Conversations**: Maintains full chat history across the active session.
+- 🛡️ **Graceful Fallbacks**: Smart error handling for unrecognized questions.
+- 📱 **Modern UI**: Clean, mobile-friendly interface built with Streamlit.
 
-1. Ensure you have Python 3.8+ installed.
-2. Install the required dependencies:
+## 🛠️ Technologies Used
 
+| Technology | Purpose |
+| ---------- | ------- |
+| **Python** | Core backend logic and string manipulation. |
+| **Streamlit** | Frontend web framework for rendering the interactive chat UI. |
+| **Regex (`re`)** | Intent recognition and pattern matching engine. |
+
+## 🚀 Getting Started
+
+Follow these steps to run the chatbot locally on your machine.
+
+### Prerequisites
+Make sure you have Python 3.8 or higher installed on your system.
+
+### 1. Installation
+Clone the repository and install the minimal dependencies required to run the app:
 ```bash
 pip install -r requirements.txt
 ```
 
-## Usage
-
-To start the chatbot application, run the following command in your terminal:
-
+### 2. Run the Application
+Launch the Streamlit web server:
 ```bash
 streamlit run app.py
 ```
+The application will automatically open in your default browser at `http://localhost:8501`.
 
-The application will automatically open in your default web browser.
+## 📸 Screenshots
+
+*(Add your screenshots here!)*
+
+<div align="center">
+  <img src="https://via.placeholder.com/800x400.png?text=Add+Your+Screenshot+Here" alt="Chatbot Interface">
+</div>
+
+## 🎓 Target Topics Supported
+The bot is currently trained to assist with:
+1. 📚 **Library**: Timings and locations.
+2. 💰 **Tuition & Fees**: Payment deadlines and portals.
+3. 🏠 **Hostels**: Accommodation procedures and contact info.
+4. 🗺️ **Navigation**: Maps and administrative building details.
+
+---
+<div align="center">
+  <i>Developed for the AICTE Chatbot Development Assignment</i>
+</div>
